@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>How Many Plastic Gaylords Do You Need? Fleet Sizing Math | Plasticgaylord</title>
+  <meta name="description" content="Fleet sizing math for reusable bulk containers: cycle time, pipeline inventory and dwell, peak-season coverage, safety stock, and turn-ratio benchmarks.">
+  <link rel="canonical" href="https://plasticgaylord.com/blog/plastic-gaylord-fleet-sizing-demand-planning.html">
+  <meta property="og:title" content="How Many Plastic Gaylords Do You Need? Fleet Sizing Math">
+  <meta property="og:description" content="Fleet sizing math for reusable bulk containers: cycle time, pipeline inventory and dwell, peak-season coverage, safety stock, and turn-ratio benchmarks.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://plasticgaylord.com/blog/plastic-gaylord-fleet-sizing-demand-planning.html">
+  <meta property="og:image" content="https://brazenproducts.github.io/elipacko-assets/orange-box.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="600">
+  <meta property="og:site_name" content="Plasticgaylord">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Many Plastic Gaylords Do You Need? Fleet Sizing Math">
+  <meta name="twitter:description" content="Fleet sizing math for reusable bulk containers: cycle time, pipeline inventory and dwell, peak-season coverage, safety stock, and turn-ratio benchmarks.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Many Plastic Gaylords Do You Need? Fleet Sizing Math","description":"Fleet sizing math for reusable bulk containers: cycle time, pipeline inventory and dwell, peak-season coverage, safety stock, and turn-ratio benchmarks.","url":"https://plasticgaylord.com/blog/plastic-gaylord-fleet-sizing-demand-planning.html","datePublished":"2026-12-01","dateModified":"2026-12-01","publisher":{"@type":"Organization","name":"Elipacko USA","url":"https://elipacko.com"}}</script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a1a1a;line-height:1.75}
+    header{border-bottom:1px solid #e5e5e5;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:100}
+    .brand{font-size:.95rem;font-weight:800;color:#1a1a1a;letter-spacing:-.4px;text-decoration:none}
+    .brand em{color:#d97706;font-style:normal}
+    nav a{color:#555;font-size:.8rem;text-decoration:none;font-weight:500;margin-left:1.4rem}
+    nav a:hover{color:#d97706}
+    .wrap{max-width:740px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+    .post-cat{font-size:.72rem;color:#d97706;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:.6rem}
+    h1{font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;line-height:1.18;margin-bottom:.9rem;color:#0a1628}
+    .byline{font-size:.78rem;color:#aaa;border-bottom:1px solid #eee;padding-bottom:1.1rem;margin-bottom:1.8rem}
+    h2{font-size:1.05rem;font-weight:700;color:#0a1628;margin:2.2rem 0 .6rem}
+    h3{font-size:.96rem;font-weight:700;color:#0a1628;margin:1.6rem 0 .4rem}
+    p{color:#3d3d3d;margin-bottom:1rem;font-size:.97rem}
+    ul,ol{color:#3d3d3d;font-size:.97rem;padding-left:1.5rem;margin-bottom:1rem}
+    li{margin-bottom:.45rem}
+    a{color:#d97706;font-weight:600;text-decoration:none}
+    a:hover{text-decoration:underline}
+    strong{color:#1a1a1a}
+    .cta{background:#fffbf0;border:1.5px solid #d97706;border-radius:8px;padding:1.4rem 1.6rem;margin:2.2rem 0}
+    .cta p{margin-bottom:.4rem;color:#78350f}
+    .cta a{color:#78350f;font-weight:700}
+    footer{border-top:1px solid #eee;padding:2rem 1.5rem;text-align:center;color:#bbb;font-size:.76rem;max-width:740px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Plasticgaylord <em>Guide</em></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/blog/index.html">Blog</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <p class="post-cat">Industry Guide</p>
+    <h1>How Many Plastic Gaylords Do You Need? Fleet Sizing Math</h1>
+    <p class="byline">Plasticgaylord Editorial &bull; December 2026</p>
+    <p>There is a comfortable fiction in bulk packaging procurement: that fleet size equals weekly volume divided by containers per load, rounded up a little. Operations teams who plan that way spend the next year renting trailer space, scrambling in peak season, and explaining why capital sits idle in February. Fleet sizing for reusable bulk containers is a pipeline problem, not a volume problem. The containers you own are never all full and never all available — a meaningful share is always in transit, at a customer, in cleaning, or staged empty waiting for the next cycle.</p><p>This guide walks through the arithmetic that actually governs fleet size, and the operational levers that change it.</p><h2>Start With Cycle Time, Not Volume</h2><p>Volume tells you how many containers leave. Cycle time tells you how many must exist to keep them leaving. The governing relationship is simple: fleet size equals throughput per day multiplied by total cycle days, plus safety stock. If a facility fills sixty gaylords a day and a container takes twelve days to travel out, be emptied, return, and get cleaned, then the steady-state requirement is 720 units before a single buffer unit. Most teams that "run short at 400" have been sizing on volume and ignoring the twelve days of pipeline.</p><h2>Map the Whole Pipeline</h2><p>Break total cycle time into its segments and measure each one rather than accepting a blended average:</p><ul><li><strong>Dwell at origin.</strong> Filled, waiting for a truck. Often the largest and most overlooked segment.</li><li><strong>In transit.</strong> Outbound and inbound legs combined.</li><li><strong>Dwell at destination.</strong> Time at the customer before the container is emptied and released.</li><li><strong>Return transit and consolidation.</strong> Waiting for a full backhaul load is where days vanish.</li><li><strong>Cleaning and inspection.</strong> Turnaround time at the wash station, plus any queue behind it.</li></ul><p>When you write each segment down, the improvement opportunities usually appear in dwell and consolidation rather than in anything capital-intensive. Cutting destination dwell by two days is free. Buying two hundred extra containers to cover the same gap is not.</p><h2>Separate Peak From Baseline</h2><p>Size for the peak month, then decide how to cover it. There are three options and they have different cost profiles. Buying to peak means paying for idle capacity eleven months a year. Buying to average plus a seasonal rental layer keeps capital efficient but adds coordination risk. Blending in one-way or nestable units for the surge is common in agricultural and beverage lanes where the peak is short and predictable. Model the peak explicitly and pick a strategy; do not let the peak arrive as a surprise and get solved with expedited freight.</p><h2>Safety Stock Is a Number, Not a Feeling</h2><p>Set safety stock against measured variability, not a round percentage. If return times vary by a standard deviation of two days, buffer equal to two days of throughput covers most of the variance. If a single large customer habitually holds containers thirty days past promise, that is not variance, that is a policy problem — and it belongs in the contract, not the buffer.</p><h2>The Turn Ratio Benchmark</h2><p>Compute turns per year: annual trips divided by fleet size. A fleet turning twelve times is working; a fleet turning four times is either oversized, or the pipeline is slow, or filled units are sitting. Track the ratio quarterly. A falling turn ratio with flat volume is the earliest signal that empties are pooling somewhere in the supply chain.</p><h2>Stage the Capital</h2><p>Fleets almost never need to arrive at final size on day one. A phased buy, sized to a validated cycle time, de-risks the model: run a lane, measure the real return time, then size the rest from evidence. This is also where direct-manufacturer sourcing changes the decision. <a href="https://elipacko.com/pp-gaylord-boxes/">Plastic gaylord containers from Elipacko</a> are built to order in custom dimensions, so a fleet can be matched to rack and trailer geometry rather than forcing the operation to fit a catalog size. Where a mixed system makes sense, the wider <a href="https://elipacko.com/pp-corrugated-boxes/">PP corrugated bulk boxes</a> range lets a buyer standardize footprint across sizes and cut SKU count.</p><p>Because Elipacko manufactures directly in Thailand and Vietnam under a zero percent anti-dumping duty position, with FDA-compliant resin and US manufacturing in development, replenishment of a phased fleet does not carry distributor markup on every tranche.</p><h2>The Takeaway</h2><p>Fleet size is throughput multiplied by cycle time plus a buffer sized on measured variability. Measure every segment of the pipeline, size to peak on purpose, watch turns per year, and buy in stages. Teams that plan this way buy fewer containers than they feared and run short far less often than they expect.</p>
+  </div>
+  <footer>
+    <p>&copy; 2026 Plasticgaylord — Industry guides and packaging information</p>
+  </footer>
+</body>
+</html>
